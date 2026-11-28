@@ -13,7 +13,7 @@ export function Layout() {
         
         <div className={styles.container}>
           <p>Made by Annie.</p>
-          <a href="https://github.com/anniekatz/wedding-website" target="_blank" rel="noopener noreferrer" className={styles.freeLink}>Open-source & free to use.</a>
+          <a href="https://github.com/anniekane/wedding-website" target="_blank" rel="noopener noreferrer" className={styles.freeLink}>Open-source & free to use.</a>
         </div>
       </footer>
     </div>
